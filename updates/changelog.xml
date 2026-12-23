@@ -1,1 +1,19 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>pkg_jtimagelightboxpro</element>
+    <type>package</type>
+    <version>2.0.0</version>
+    <addition>
+      <item>Browse article images with arrow keys or swipes, zoom in and switch to full screen.</item>
+      <item>Filter images by minimum width and exclude selected article categories.</item>
+      <item>Use the plugin in English, Turkish, German or French.</item>
+    </addition>
+    <change>
+      <item>Move updates to GitHub and preserve existing lightbox preferences when upgrading from 1.1.9.</item>
+    </change>
+    <remove>
+      <item>Remove commercial activation and the legacy AJAX license plugin.</item>
+    </remove>
+  </changelog>
+</changelogs>
